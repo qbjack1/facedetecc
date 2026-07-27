@@ -1,5 +1,7 @@
 # Interactive Facial Detection Streamlit Web App
 
+Public Streamlit app link: https://facedetecc-mini.streamlit.app/
+
 A lightweight computer vision portfolio project that detects faces in uploaded images using MediaPipe's TFLite face detector and displays the results in a Streamlit interface.
 
 The app is designed to be compute-friendly: it runs inference on a single uploaded image, reports the number of detected faces, shows detection latency, and draws bounding boxes with confidence scores.
