@@ -1,4 +1,4 @@
-# Interactive Facial Detection Project
+# Facedetecc: An Interactive Facial Detection Project
 
 Public Streamlit app link: https://facedetecc-mini.streamlit.app/
 
