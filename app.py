@@ -55,7 +55,7 @@ VIDEO_MIME_TYPES = {
     ".mkv": "video/x-matroska",
 }
 
-APP_TITLE = "Face Detection: A Project by QBjack"
+APP_TITLE = "Facedetecc: An Interactive Facial Detection Project by QBjack"
 GITHUB_REPO_1 = "https://github.com/qbjack1/facedetecc"
 GITHUB_REPO_2 = "https://github.com/qbjack1/Portfolio"
 
