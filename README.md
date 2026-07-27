@@ -1,12 +1,13 @@
-# Interactive Facial Detection Streamlit Web App
+# Interactive Facial Detection Project
 
 Public Streamlit app link: https://facedetecc-mini.streamlit.app/
 
-A lightweight computer vision portfolio project that detects faces in images and
-videos using MediaPipe's TFLite face detector and displays the results in a
-Streamlit interface.
+Facedetecc is a Streamlit-powered computer vision project that detects faces in images and
+in videos using MediaPipe's TFLite face detector and displays the results in an
+interactive interface.
 
-The app is designed to be compute-friendly. Images are processed immediately,
+The app is designed to be compute-friendly, with three varieties of face detector models
+to choose from depending on the situation. Image analysis is processed immediately,
 while video analysis uses an adjustable frame rate and duration limit.
 
 ## Features
@@ -28,18 +29,19 @@ while video analysis uses an adjustable frame rate and duration limit.
 
 ```text
 .
-|-- app.py                  # Streamlit app and MediaPipe detection pipeline
+|-- app.py                    # Streamlit app and MediaPipe detection pipeline
 |-- blaze_face_short_range.tflite
 |-- blaze_face_full_range.tflite
 |-- blaze_face_full_range_sparse.tflite
-|                            # Selectable MediaPipe face detector models
-|-- sample_image_1.jpg      # Sample image
-|-- sample_image_2.jpg      # Sample image
-|-- sample_image_3.png      # Sample image
-|-- sample_video_feed.mp4   # Sample video
-|-- launch.bat              # Windows helper for launching the app
-|-- requirements.txt        # Python dependencies
-`-- README.md               # Project documentation
+|                              # Selectable MediaPipe face detector models
+|-- sample_image_1.jpg        # Sample image
+|-- sample_image_2.jpg        # Sample image
+|-- sample_image_3.png        # Sample image
+|-- sample_video_feed_1.mp4   # Sample video
+|-- sample_video_feed_2.mp4   # Sample video
+|-- launch.bat                # Windows helper for launching the app
+|-- requirements.txt          # Python dependencies
+`-- README.md                 # Project documentation
 ```
 
 ## Setup
@@ -110,6 +112,8 @@ On Windows, you can also run:
 
 ## Limitations
 
-- Because this project prioritizes lightweight, accessible computation, the face detector may be less robust on challenging images, such as low-light scenes, small faces, side profiles, occlusions, or crowded group photos.
-- Browser playback of uploaded AVI, MOV, or MKV files depends on browser codec
-  support, although OpenCV may still be able to process them.
+- Because this project prioritizes lightweight, accessible computation, the face detector
+  may be less robust on challenging images, such as low-light scenes, small faces, side
+  profiles, occlusions, or crowded group photos.
+- Browser playback of uploaded AVI, MOV, or MKV files depends on browser codec support,
+  although OpenCV may still be able to process them.
